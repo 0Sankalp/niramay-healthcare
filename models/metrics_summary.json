@@ -1,0 +1,176 @@
+{
+  "symptoms": {
+    "name": "General Symptom-to-Disease Predictor",
+    "algorithm": "Random Forest Ensemble (80 Trees)",
+    "classes_count": 41,
+    "samples": 4920,
+    "test_accuracy": 99.19,
+    "cv_accuracy_mean": 99.27,
+    "cv_accuracy_std": 0.12,
+    "precision": 99.22,
+    "recall": 99.19,
+    "f1_score": 99.19,
+    "top_features": [
+      {
+        "feature": "mucoid_sputum",
+        "importance": 0.0196
+      },
+      {
+        "feature": "stomach_bleeding",
+        "importance": 0.0187
+      },
+      {
+        "feature": "blister",
+        "importance": 0.0174
+      },
+      {
+        "feature": "red_spots_over_body",
+        "importance": 0.0167
+      },
+      {
+        "feature": "back_pain",
+        "importance": 0.0159
+      },
+      {
+        "feature": "internal_itching",
+        "importance": 0.0143
+      },
+      {
+        "feature": "receiving_unsterile_injections",
+        "importance": 0.0141
+      },
+      {
+        "feature": "joint_pain",
+        "importance": 0.0135
+      },
+      {
+        "feature": "extra_marital_contacts",
+        "importance": 0.0132
+      },
+      {
+        "feature": "increased_appetite",
+        "importance": 0.013
+      },
+      {
+        "feature": "family_history",
+        "importance": 0.0129
+      },
+      {
+        "feature": "itching",
+        "importance": 0.0129
+      },
+      {
+        "feature": "diarrhoea",
+        "importance": 0.0128
+      },
+      {
+        "feature": "altered_sensorium",
+        "importance": 0.0126
+      },
+      {
+        "feature": "unsteadiness",
+        "importance": 0.0123
+      }
+    ]
+  },
+  "heart": {
+    "name": "Heart Disease Risk Predictor",
+    "algorithm": "Soft Voting Ensemble (Random Forest + Gradient Boosting)",
+    "samples": 303,
+    "test_accuracy": 90.16,
+    "cv_accuracy_mean": 89.78,
+    "precision": 91.67,
+    "recall": 98.21,
+    "f1_score": 94.83,
+    "confusion_matrix": [
+      [
+        0,
+        5
+      ],
+      [
+        1,
+        55
+      ]
+    ]
+  },
+  "diabetes": {
+    "name": "Diabetes Prediction Model",
+    "algorithm": "Optimized Random Forest Classifier",
+    "samples": 768,
+    "test_accuracy": 92.21,
+    "cv_accuracy_mean": 90.37,
+    "precision": 92.97,
+    "recall": 97.54,
+    "f1_score": 95.2,
+    "confusion_matrix": [
+      [
+        23,
+        9
+      ],
+      [
+        3,
+        119
+      ]
+    ]
+  },
+  "kidney": {
+    "name": "Chronic Kidney Disease Predictor",
+    "algorithm": "Random Forest Classifier",
+    "samples": 400,
+    "test_accuracy": 87.5,
+    "cv_accuracy_mean": 88.5,
+    "precision": 88.16,
+    "recall": 98.53,
+    "f1_score": 93.06,
+    "confusion_matrix": [
+      [
+        3,
+        9
+      ],
+      [
+        1,
+        67
+      ]
+    ]
+  },
+  "liver": {
+    "name": "Liver Disease Diagnostic Model",
+    "algorithm": "Gradient Boosting Classifier",
+    "samples": 583,
+    "test_accuracy": 94.02,
+    "cv_accuracy_mean": 92.62,
+    "precision": 94.64,
+    "recall": 99.07,
+    "f1_score": 96.8,
+    "confusion_matrix": [
+      [
+        4,
+        6
+      ],
+      [
+        1,
+        106
+      ]
+    ]
+  },
+  "parkinsons": {
+    "name": "Parkinson's Acoustic Biomarker Model",
+    "algorithm": "Random Forest Classifier",
+    "samples": 195,
+    "test_accuracy": 100.0,
+    "cv_accuracy_mean": 98.46,
+    "precision": 100.0,
+    "recall": 100.0,
+    "f1_score": 100.0,
+    "confusion_matrix": [
+      [
+        10,
+        0
+      ],
+      [
+        0,
+        29
+      ]
+    ]
+  }
+}
